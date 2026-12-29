@@ -1,0 +1,10 @@
+kasus,hasil
+test_valid_input_shows_result,lulus
+test_empty_field_shows_error_no_result,lulus
+test_below_min_shows_error,lulus
+test_above_max_shows_error,lulus
+test_boundary_min_and_max_accepted,lulus
+test_disclaimer_always_visible,lulus
+test_form_fields_follow_meta[S1-8],lulus
+test_form_fields_follow_meta[S3-None],lulus
+test_missing_model_shows_instruction,lulus

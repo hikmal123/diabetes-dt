@@ -1,0 +1,59 @@
+{
+  "scenario": "S4",
+  "criterion": "gini",
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BMI"
+  ],
+  "ranges": {
+    "Pregnancies": {
+      "min": 0.0,
+      "max": 17.0
+    },
+    "Glucose": {
+      "min": 44.0,
+      "max": 199.0
+    },
+    "BloodPressure": {
+      "min": 24.0,
+      "max": 122.0
+    },
+    "SkinThickness": {
+      "min": 7.0,
+      "max": 99.0
+    },
+    "Insulin": {
+      "min": 14.0,
+      "max": 846.0
+    },
+    "BMI": {
+      "min": 18.2,
+      "max": 67.1
+    },
+    "DiabetesPedigreeFunction": {
+      "min": 0.078,
+      "max": 2.42
+    },
+    "Age": {
+      "min": 21.0,
+      "max": 81.0
+    }
+  },
+  "best_params": {
+    "selector__k": 3,
+    "tree__max_depth": 5,
+    "tree__min_samples_leaf": 10
+  },
+  "n_train": 768,
+  "ig_scores_final": {
+    "Pregnancies": 0.06098491461047906,
+    "Glucose": 0.11773326430464359,
+    "BloodPressure": 0.0017629530637111035,
+    "SkinThickness": 0.012371636958805832,
+    "Insulin": 0.012804231832826751,
+    "BMI": 0.08104043876020284,
+    "DiabetesPedigreeFunction": 0.014589811660974839,
+    "Age": 0.05139531623906901
+  }
+}
